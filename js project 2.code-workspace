@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "js project 2"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "js project 2"
+	}
+}
